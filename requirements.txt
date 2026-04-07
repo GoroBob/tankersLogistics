@@ -1,0 +1,7 @@
+mesa
+plotly
+dash
+pandas
+numpy
+python-dotenv
+requests

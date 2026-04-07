@@ -1,0 +1,30 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Data files — download fresh from IMF PortWatch (see data/README.md)
+data/arrivals-of-ships_1_.csv
+data/chart.csv
+data/simulation_output.csv
+data/suez_validation_output.csv
+
+# Notebooks output
+notebooks/hormuz_barrels.png
+notebooks/.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.dbdata/arrivals-of-ships*.csv
+.claude/
+data/*.csv
