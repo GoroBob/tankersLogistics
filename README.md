@@ -1,5 +1,9 @@
 # tankersLogistics
 
+## Disclaimer
+
+The projects contained in this repository are personal initiatives developed entirely in my individual capacity. All ideas, methodologies, analyses, and conclusions presented here are exclusively my own and do not represent, reflect, or relate in any way to the views, positions, or work of my employer or any other organization, institution, or third party. These projects are simulations and intellectual exercises intended for exploratory and educational purposes; their results do not imply certainty or constitute professional advice. You are welcome and encouraged to use, share, and build upon this work freely, with the understanding that you do so at your own discretion and responsibility.
+
 An agent-based simulation of crude oil tanker dynamics through the Strait of Hormuz, modelling the logistics recovery curve when a disrupted corridor reopens.
 
 ## Motivation
